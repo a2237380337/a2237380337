@@ -1,8 +1,8 @@
 ![ykchang — Agent runtimes and backend systems. A headphone-wearing character and a cat watch the sunset over Shanghai.](./shanghai-dusk.jpg)
 
 <p align="center">
-  <a href="#research">☄️ Research</a> &nbsp; ⟡ &nbsp;
-  <a href="#experience">🌆 Experience</a> &nbsp; ⟡ &nbsp;
+  <a href="#research">🦋 Research</a> &nbsp; ✧ &nbsp;
+  <a href="#experience">🌸 Experience</a> &nbsp; ✧ &nbsp;
   <a href="#lab-notes">🐾 Lab notes</a>
 </p>
 
@@ -11,6 +11,8 @@ I'm **ykchang**, a master's student in Control Science and Engineering at **Shan
 I started out building Go services for industrial equipment. Now I build AI agents as a full-stack intern at **ByteDance**. My favorite systems question is what it takes to replay an agent’s decisions reliably.
 
 ## Research
+
+<img align="right" width="116" src="./murasame-notes.png" alt="Murasame taking research notes" />
 
 **Can restoring a sandbox change which agent strategy looks better?**
 
@@ -36,6 +38,10 @@ Two sandboxes can hold identical files while the service is running in only one 
 | `2025–26` | **Industrial AI** | Built Go services for device data collection and implemented bounded concurrency for a multi-agent task scheduler. |
 
 ## Lab notes
+
+<p align="center">
+  <img width="408" src="./murasame-lab.png" alt="Murasame at a laptop with a sleeping black cat, framed by blossoms and braided cords" />
+</p>
 
 <details>
 <summary><strong>01 · What survives a rollback?</strong> &nbsp; <code>Go</code> <code>Rust</code></summary>
@@ -72,3 +78,5 @@ Suppose March and April both had 42 orders. A query for April can give the right
 ## Toolbox
 
 ![Go · Python · TypeScript · Linux · PostgreSQL · gRPC](./stack.svg)
+
+<p align="center"><sub>✿ &nbsp; ムラサメ · Senren＊Banka fan art &nbsp; ✿</sub></p>
