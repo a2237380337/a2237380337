@@ -4,15 +4,28 @@
 
 I'm **ykchang**, a master's student in Control Science and Engineering at **Shanghai Jiao Tong University**, where I also studied automation.
 
-I started out writing Go services for industrial equipment. These days I build tools for agents that edit files and run commands. Both jobs keep bringing me back to the same question.
+I started out building Go services for industrial equipment. Today I work on agent runtimes and the tools that let us replay and evaluate an agent's decisions.
 
-**If the process dies halfway through, what can we safely replay?**
+### `$ cat research.md`
+
+**Can restoring a sandbox change which agent strategy looks better?**
+
+My research focuses on **counterfactual evaluation of tool-using agents**. I branch from a shared decision point and test alternative actions in isolated environments. I compare those outcomes with uninterrupted runs to see when restoring files or process state changes the ranking of strategies.
+
+<details>
+<summary>Why the same files can lead to different decisions</summary>
+
+Imagine an agent has just edited a service configuration. Should it reload the service or start it?
+
+Two sandboxes can hold identical files while the service is running in only one of them. A reload can succeed in one and fail in the other. If we restore just the files, we might end up measuring the effect of the restore itself.
+
+</details>
 
 ### `$ cat experience.md`
 
 | When | Focus | Work |
 | :--- | :--- | :--- |
-| `next` | **Full-stack development** | Incoming internship building AI agents. |
+| `now` | **ByteDance** | Full-stack engineering intern building AI agents. |
 | `2026` | **Agent infrastructure** · Quant research | Worked on private workspaces for experiments, with incremental checkpoints, diff review, and rollback. |
 | `2025–26` | **Industrial AI** | Built Go services for device data collection and implemented bounded concurrency for a multi-agent task scheduler. |
 
