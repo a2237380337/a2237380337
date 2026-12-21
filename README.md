@@ -10,10 +10,6 @@ The question I keep coming back to is **what can we safely replay after a crash?
 - **Orchestration** · Run independent steps in parallel and make cancellation reach the last worker.
 - **Data pipelines** · Handle the awkward moment when a write succeeds but the acknowledgement never arrives.
 
-### `$ ls projects/`
-
-[**anna-mini-notes ↗**](https://github.com/a2237380337/anna-mini-notes) · A lightweight notes app with a TypeScript interface and a Go summarizer.
-
 ---
 
 `Go`  `Python`  `TypeScript`  `Linux`  `PostgreSQL`
