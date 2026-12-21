@@ -1,9 +1,9 @@
-![ykchang — Agent runtimes and backend systems against a pixel-art Shanghai skyline.](./night.svg)
+![ykchang — Agent runtimes and backend systems. A headphone-wearing character and a cat watch the sunset over Shanghai.](./shanghai-dusk.jpg)
 
 <p align="center">
-  <a href="#research">🔬 Research</a> &nbsp; ⟡ &nbsp;
-  <a href="#experience">⚡ Experience</a> &nbsp; ⟡ &nbsp;
-  <a href="#lab-notes">🧪 Lab notes</a>
+  <a href="#research">☄️ Research</a> &nbsp; ⟡ &nbsp;
+  <a href="#experience">🌆 Experience</a> &nbsp; ⟡ &nbsp;
+  <a href="#lab-notes">🐾 Lab notes</a>
 </p>
 
 I'm **ykchang**, a master's student in Control Science and Engineering at **Shanghai Jiao Tong University**, where I also studied automation.
