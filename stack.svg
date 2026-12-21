@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="108" viewBox="0 0 1120 108" role="img" aria-labelledby="title">
+<title id="title">Toolbox · Go, Python, TypeScript, Linux, PostgreSQL, gRPC</title>
+<defs><linearGradient id="bar"><stop stop-color="#101638"/><stop offset=".5" stop-color="#241446"/><stop offset="1" stop-color="#100e2e"/></linearGradient>
+<linearGradient id="rule"><stop stop-color="#68ffe1"/><stop offset=".45" stop-color="#a48aff"/><stop offset="1" stop-color="#ff80b7"/></linearGradient></defs>
+<rect width="1120" height="108" fill="url(#bar)" rx="16"/>
+<path stroke="url(#rule)" stroke-width="4" d="M24 3h1072"/>
+<path stroke="#4a3b74" stroke-width="2" d="M159 34v40m172 0V34m229 0v40m152 0V34m230 0v40"/>
+<g font-family="Menlo,Consolas,'Liberation Mono',monospace" font-size="23" font-weight="bold" fill="#f5f1ff">
+<path stroke="#6cf0f9" fill="none" stroke-width="5" d="M28 45h24M34 54h16M40 63h12M55 54l13-13 13 13-13 13z"/><text x="96" y="62">Go</text>
+<path fill="#7facff" d="M189 38h24v18h-17v8h-15V46h8z"/><path fill="#ffe085" d="M219 70h-21V58h17V46h11v18h-7z"/><path fill="#181439" d="M194 41h4v4h-4zM212 63h4v4h-4z"/><text x="238" y="62">Python</text>
+<rect x="352" y="36" width="38" height="38" rx="4" fill="#61adff"/><text x="361" y="67" font-size="20" fill="#101332">TS</text><text x="402" y="62">TypeScript</text>
+<path fill="none" stroke="#bc9cff" stroke-width="5" d="M580 42l12 12-12 12m14 0h20"/><text x="627" y="62">Linux</text>
+<g stroke="#ff86c1" stroke-width="3" fill="#49244f"><path d="M734 42v24a17 6 0 0 0 34 0V42z"/><ellipse cx="751" cy="42" rx="17" ry="6"/><path d="M734 54a17 6 0 0 0 34 0"/></g><text x="781" y="62">PostgreSQL</text>
+<path stroke="#ffab7f" stroke-width="5" fill="none" d="M967 46h38l-9-9m9 26h-38l9 9"/><text x="1021" y="62">gRPC</text>
+</g></svg>

@@ -1,19 +1,25 @@
-![ykchang — Agent runtimes and backend systems. Checkpoint, rollback, resume.](./runtime.svg)
+![ykchang — Agent runtimes and backend systems against a pixel-art Shanghai skyline.](./night.svg)
 
-### `$ whoami`
+<p align="center">
+  <a href="#research">🔬 Research</a> &nbsp; ⟡ &nbsp;
+  <a href="#experience">⚡ Experience</a> &nbsp; ⟡ &nbsp;
+  <a href="#lab-notes">🧪 Lab notes</a>
+</p>
 
 I'm **ykchang**, a master's student in Control Science and Engineering at **Shanghai Jiao Tong University**, where I also studied automation.
 
-I started out building Go services for industrial equipment. Today I work on agent runtimes and the tools that let us replay and evaluate an agent's decisions.
+I started out building Go services for industrial equipment. Now I build AI agents as a full-stack intern at **ByteDance**. My favorite systems question is what it takes to replay an agent’s decisions reliably.
 
-### `$ cat research.md`
+## Research
 
 **Can restoring a sandbox change which agent strategy looks better?**
 
 My research focuses on **counterfactual evaluation of tool-using agents**. I branch from a shared decision point and test alternative actions in isolated environments. I compare those outcomes with uninterrupted runs to see when restoring files or process state changes the ranking of strategies.
 
+![Example — identical files, different service states. Reload succeeds for the running service and fails for the stopped one.](./branch.svg)
+
 <details>
-<summary>Why the same files can lead to different decisions</summary>
+<summary><strong>Inside the diagram · Why the same files can lead to different outcomes</strong></summary>
 
 Imagine an agent has just edited a service configuration. Should it reload the service or start it?
 
@@ -21,15 +27,15 @@ Two sandboxes can hold identical files while the service is running in only one 
 
 </details>
 
-### `$ cat experience.md`
+## Experience
 
 | When | Focus | Work |
 | :--- | :--- | :--- |
-| `now` | **ByteDance** | Full-stack engineering intern building AI agents. |
+| 🟢 `Now` | **ByteDance** | Full-stack engineering intern building AI agents. |
 | `2026` | **Agent infrastructure** · Quant research | Worked on private workspaces for experiments, with incremental checkpoints, diff review, and rollback. |
 | `2025–26` | **Industrial AI** | Built Go services for device data collection and implemented bounded concurrency for a multi-agent task scheduler. |
 
-### `$ ls lab-notes/`
+## Lab notes
 
 <details>
 <summary><strong>01 · What survives a rollback?</strong> &nbsp; <code>Go</code> <code>Rust</code></summary>
@@ -63,6 +69,6 @@ Suppose March and April both had 42 orders. A query for April can give the right
 
 </details>
 
----
+## Toolbox
 
-**Toolbox** &nbsp; `Go` `Python` `TypeScript` `Linux` `PostgreSQL` `gRPC`
+![Go · Python · TypeScript · Linux · PostgreSQL · gRPC](./stack.svg)

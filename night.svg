@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1120" height="368" viewBox="0 0 1120 368" role="img" aria-labelledby="title">
+<title id="title">ykchang · Agent runtimes and backend systems · Shanghai at dusk</title>
+<defs>
+  <linearGradient id="sky" x2="0" y2="1">
+    <stop stop-color="#0d0930"/><stop offset=".36" stop-color="#452084"/><stop offset=".66" stop-color="#e14ea2"/><stop offset=".82" stop-color="#ff996e"/><stop offset="1" stop-color="#672177"/>
+  </linearGradient>
+  <linearGradient id="night">
+    <stop stop-color="#090c29"/><stop offset=".38" stop-color="#100d34" stop-opacity=".97"/><stop offset=".68" stop-color="#241453" stop-opacity=".03"/>
+  </linearGradient>
+  <linearGradient id="sun" x2="0" y2="1">
+    <stop stop-color="#fff5b9"/><stop offset=".42" stop-color="#ffad78"/><stop offset="1" stop-color="#ff4297"/>
+  </linearGradient>
+  <radialGradient id="halo">
+    <stop stop-color="#ffbb79" stop-opacity=".75"/><stop offset=".53" stop-color="#ff6e98" stop-opacity=".45"/><stop offset="1" stop-color="#fd5a9e" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="river" x2="0" y2="1">
+    <stop stop-color="#581b78"/><stop offset="1" stop-color="#100e32"/>
+  </linearGradient>
+  <linearGradient id="letters" x2="0" y2="1">
+    <stop stop-color="#fff"/><stop offset=".52" stop-color="#f9f3ff"/><stop offset="1" stop-color="#85fbff"/>
+  </linearGradient>
+  <pattern id="stars" width="173" height="97" patternUnits="userSpaceOnUse">
+    <path fill="#97d9ff" d="M15 24h2v2h-2zM140 78h3v3h-3zM72 59h2v2h-2zM119 8h1v1h-1zM43 77h1v1h-1zM105 42h2v2h-2z"/>
+  </pattern>
+  <pattern id="windows" width="32" height="46" patternUnits="userSpaceOnUse">
+    <path fill="#b281fb" d="M3 4h3v5H3zM11 4h3v5h-3zM19 16h3v5h-3zM27 16h3v5h-3zM11 28h3v5h-3zM3 40h3v3H3zM19 40h3v3h-3z"/>
+    <path fill="#ff96c8" d="M3 16h3v5H3zM27 4h3v5h-3zM19 28h3v5h-3z"/>
+  </pattern>
+  <pattern id="stripes" width="4" height="10" patternUnits="userSpaceOnUse">
+    <path stroke="#86e9ff" stroke-width="3" d="M0 2h4"/>
+  </pattern>
+  <clipPath id="frame"><rect width="1120" height="368" rx="18"/></clipPath>
+  <clipPath id="cut"><path d="M700 30h235v95H700zM700 128h235v16H700zM700 148h235v13H700zM700 166h235v11H700zM700 183h235v9H700zM700 200h235v8H700zM700 217h235v6H700zM700 231h235v5H700z"/></clipPath>
+  <path id="spark" d="M-2-9h4v7h7v4H2v7h-4V2h-7v-4h7z"/>
+  <path id="back" d="M466 287v-40h28v-33h19v-17h15v-16h18v27h28v-57h11v-11h10v11h6v69h22v-26h13v-7h9v-28h22v61h14v-36h26v14h12v-27h14v-14h14v67h18v-14h8v-18h21v49h24v-56h11v-16h18v36h15v-76h9v-8h11v8h7v54h21v-38h15v72h16v-76h12v-21h20v74h13v-38h36v-23h16v-10h10v40h29v-11h21v137z"/>
+  <path id="front" d="M478 298v-43h44v-18h32v18h39v-71h19v7h13v60h8v-24h36v22h39v-38h26v-20h35v65h20v-30h27v-9h19v51h19v-36h50v-18h32v-31h11v-9h19v89h17v-27h47v-38h18v-12h27v-21h45v133z"/>
+  <path id="word" fill-rule="evenodd" d="M0 2h1v3h3V2h1v6H4v1H0V8h4V6H1V5H0z M6 0h1v4h1V3h1V2h2v1h-1v1H9v1h1v1h1v1H9V6H8V5H7v2H6z M13 2h4v1h-4v3h4v1h-4V6h-1V3h1z M18 0h1v2h3v1h1v4h-1V3h-3v4h-1z M25 2h3v1h1v4h-4V6h-1V5h1V4h3V3h-3z M25 5h3v1h-3z M30 2h4v1h1v4h-1V3h-3v4h-1z M37 2h4v6h-1v1h-4V8h4V7h-3V6h-1V3h1z M37 3h3v3h-3z"/>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="1120" height="368" fill="url(#sky)"/>
+<circle cx="818" cy="143" r="241" fill="url(#halo)"/>
+<rect width="1120" height="255" fill="url(#stars)" opacity=".7"/>
+<circle cx="818" cy="143" r="100" fill="url(#sun)" clip-path="url(#cut)"/>
+<path d="M570 118h121m-67 8h114m-36 44h106m83-72h148m-90-6h56m-129 98h194" stroke="#ff97cf" stroke-width="3" opacity=".5"/>
+<use xlink:href="#back" fill="#532676"/>
+<use xlink:href="#back" fill="url(#windows)" opacity=".45"/>
+<!-- Lujiazui -->
+<g fill="#201453" stroke-linejoin="round">
+  <path d="M674 274l23-75 2-103h8l2 103 24 75h-10l-20-57-18 57z"/>
+  <path d="M703 39v174" stroke="#272053" stroke-width="4"/>
+  <path d="M703 38v27" stroke="#ffbedb" stroke-width="2"/>
+  <circle cx="703" cy="37" r="3.5" fill="#fffbd2"><animate attributeName="opacity" values="1;.4;1" dur="3s" repeatCount="indefinite"/></circle>
+  <circle cx="703" cy="91" r="7"/><circle cx="703" cy="128" r="15"/><circle cx="703" cy="198" r="25"/>
+  <path d="M689 125h28m-27 6h26m-35 61h44m-46 7h48m-44 7h40" stroke="#ff62bf" stroke-width="3"/>
+  <path d="M684 187h14m-8-66h8m-2 26v26" stroke="#ffdcc6" stroke-width="2"/>
+  <path d="M868 270V137l13-33h19l9 33v133z" fill="#19194d"/>
+  <path d="M873 144h27v99h-27z" fill="url(#stripes)" opacity=".5"/>
+  <path d="M881 127l5-16h9l4 16z" fill="#fd81ab"/>
+  <path d="M911 266v-98h8v-23h6v-19h7v-16h6V84h3v26h5v16h7v19h7v23h7v98z"/>
+  <path d="M940 113v133m-9-101v85m18-85v80" stroke="#e781f0" stroke-width="3"/>
+  <path d="M974 265V114L992 61l24-13 9 96v121z" fill="#161749"/>
+  <path d="M979 125l17-60 14-8-5 76-23 70z" fill="#773fae"/>
+  <path d="M979 125l17-60 14-8-5 76-23 70z" fill="url(#stripes)" opacity=".75"/>
+  <path d="M1015 50l-5 87-26 82" stroke="#6ff9fa" stroke-width="3" fill="none"/>
+</g>
+<use xlink:href="#front" fill="#101131"/>
+<use xlink:href="#front" fill="url(#windows)" opacity=".6"/>
+<path d="M602 196v38m6-38v18m178 19v18m6-18v18m174-59h-17m-141 82h51m-214-42h14" stroke="#51edea" stroke-width="3"/>
+<path d="M736 194h32m89 43h41m125 4h-31m56-37h23" stroke="#ff70be" stroke-width="4"/>
+<rect x="0" y="288" width="1120" height="80" fill="url(#river)"/>
+<path d="M502 287h618" stroke="#b76cff" stroke-width="2"/>
+<path d="M582 296h65m58 0h24m57 2h20m62-3h62m43 4h49m-361 12h30m167 1h18m-120 8h45m77 15h26m-122 6h20m-22 11h27" stroke="#66e8ff" stroke-width="3" opacity=".7"/>
+<path d="M670 298h26m-12 4h53m-38 6h26m-34 11h27m-42 5h40m-4 6h15m-42 9h20m94-43h59m-50 7h33m-43 7h42m-31 12h23m-2 9h32m31-30h26m-12 7h31m-32 11h24m67-24h22" stroke="#ff80b3" stroke-width="3">
+  <animateTransform attributeName="transform" type="translate" values="-4 0;5 0;-4 0" dur="5s" repeatCount="indefinite"/>
+</path>
+<rect width="1120" height="368" fill="url(#night)"/>
+<path d="M489 12h85v5h-85zM516 24h92v3h-92z" fill="#ae88ff" opacity=".23"/>
+<g fill="#85fbff"><use xlink:href="#spark" x="589" y="81"/><use xlink:href="#spark" x="1066" y="64"/><use xlink:href="#spark" x="62" y="213" transform="translate(23 104) scale(.56)"/></g>
+<g fill="#ffe7a4"><use xlink:href="#spark" x="525" y="173"/><use xlink:href="#spark" x="755" y="43"/></g>
+<g fill="#fff" opacity=".6"><path d="M282 44h3v3h-3zM366 75h3v3h-3zM423 38h3v3h-3zM512 67h3v3h-3zM192 229h3v3h-3zM594 278h3v3h-3zM486 302h3v3h-3zM352 335h3v3h-3zM57 84h3v3h-3z"/></g>
+<g font-family="Menlo,Consolas,'Liberation Mono',monospace">
+  <text x="57" y="61" fill="#7ff8e3" font-weight="bold" font-size="21">~/ykchang <tspan fill="#a79bce"> $ whoami</tspan></text>
+  <g transform="translate(57 96) scale(10)">
+    <use xlink:href="#word" x=".45" y=".65" fill="#e34da9"/>
+    <use xlink:href="#word" x="-.24" y=".25" fill="#26b3ca"/>
+    <use xlink:href="#word" fill="url(#letters)"/>
+  </g>
+  <path d="M482 163h32" stroke="#78fbee" stroke-width="9"><animate attributeName="opacity" values="1;1;.2;.2;1" dur="2.4s" repeatCount="indefinite"/></path>
+  <text x="57" y="246" fill="#f4efff" font-size="24" font-weight="bold">Agent runtimes <tspan fill="#ff76b7">/</tspan> Backend systems</text>
+  <text x="58" y="285" font-size="18" fill="#b7b7e3" letter-spacing="1.4">CHECKPOINT <tspan fill="#69fdd8">→</tspan> BRANCH <tspan fill="#69fdd8">→</tspan> REPLAY</text>
+</g>
+<!-- Rooftop and little night watchman -->
+<path fill="#080924" d="M0 343h370v-5h138v-6h73v-4h60v10h44v30H0zM914 338h37v-12h83v-8h86v50H914z"/>
+<path stroke="#805ac9" stroke-width="3" d="M951 325h83m0-8h86M0 343h325"/>
+<path d="M1025 320h41v-9h13v-12h9v-16h-9v13h-8v6h-11v-16h-7v-9h7v-33h-6v6h-6v6h-20v-6h-6v-6h-6v33h7v10h-6v25h8z" fill="#090923"/>
+<path d="M1016 274v-30h6v6h6v6h20m-25 31h-6v20m62-21h9" fill="none" stroke="#ef83c5" stroke-width="3"/>
+<path d="M1025 268h7m13 0h7" stroke="#76ffe5" stroke-width="5"/>
+</g></svg>
