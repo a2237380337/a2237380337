@@ -1,4 +1,4 @@
-![tomotake · 千恋＊万花 — Murasame in a mountain village at dusk](./tomotake.jpg)
+![tomotake · 千恋＊万花 — Murasame in a mountain village at dusk](./senren-dusk.jpg)
 
 ![Welcome to my little corner · Petals on the evening breeze · Lanterns along the river](./welcome.svg)
 
@@ -41,9 +41,7 @@ I started out building Go services for industrial equipment. Now I build AI agen
 
 <h2><img src="./chapter-3.svg" width="224" alt="Lab notes" /></h2>
 
-<p align="center">
-  <img width="366" src="./murasame-lab.png" alt="Murasame at a laptop with a sleeping cat" />
-</p>
+![Murasame watches a black cat asleep on a notebook beside her laptop at dusk.](./evening-notes.jpg)
 
 <details>
 <summary><strong>01 · Testing workspace rollback</strong> &nbsp; <img src="./go.svg" height="23" align="absmiddle" alt="Go" /> <img src="./rust.svg" height="23" align="absmiddle" alt="Rust" /></summary>
