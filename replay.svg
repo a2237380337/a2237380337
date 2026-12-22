@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="244" viewBox="0 0 1120 244" role="img" aria-labelledby="diagram">
+<title id="diagram">Same files, two service states. Reload succeeds when running and fails when stopped in this example.</title>
+<defs>
+<linearGradient id="iron" x2=".2" y2="1"><stop stop-color="#243336"/><stop offset=".55" stop-color="#101617"/><stop offset="1" stop-color="#211915"/></linearGradient>
+<linearGradient id="gold"><stop stop-color="#b47936"/><stop offset=".32" stop-color="#ffe0a0"/><stop offset=".6" stop-color="#aa6c2c"/><stop offset="1" stop-color="#edc37b"/></linearGradient>
+</defs>
+<rect width="1120" height="244" fill="url(#iron)"/>
+<path d="M6 18L18 6H1102L1114 18V226L1102 238H18L6 226Z" fill="none" stroke="url(#gold)" stroke-width="2"/>
+<path d="M523 6h74M523 238h74" stroke="#14191a" stroke-width="5"/>
+<path fill="#b8321d" stroke="#f0a258" d="M554 7l6-6 6 6-6 8zM554 237l6-8 6 8-6 6z"/>
+<g fill="none" stroke-width="3">
+<path d="M209 122h65" stroke="#bf9659"/>
+<path d="M274 122V83l16-16H975" stroke="#386859"/>
+<path d="M274 122v39l16 16H975" stroke="#8a4228"/>
+<g stroke-dasharray="14 100">
+<path d="M274 122V83l16-16H975" stroke="#a1f3c7"><animate attributeName="stroke-dashoffset" from="114" to="0" dur="2.4s" repeatCount="indefinite"/></path>
+<path d="M274 122v39l16 16H975" stroke="#ff975b"><animate attributeName="stroke-dashoffset" from="114" to="0" dur="2.4s" repeatCount="indefinite"/></path>
+</g></g>
+<path d="M262 122l12-14 12 14-12 14z" fill="#c64c27" stroke="#ffd081" stroke-width="2"/>
+<g stroke-width="2">
+<path fill="#211f1b" stroke="url(#gold)" d="M32 69l12-12h167l12 12v106l-12 12H44l-12-12z"/>
+<path fill="#e3b675" d="M98 83h25l8 8h27v31H98z"/><path fill="#ffdea2" d="M98 99h67l-7 23H91z"/>
+<path fill="#102b24" stroke="#63bc96" d="M330 67l13-34h248l13 34-13 34H343zM891 67l13-34h164l13 34-13 34H904z"/>
+<path fill="#331f19" stroke="#e87343" d="M330 177l13-34h248l13 34-13 34H343zM891 177l13-34h164l13 34-13 34H904z"/>
+<path fill="#161a1a" stroke="url(#gold)" d="M659 44l11-11h155l11 11v46l-11 11H670l-11-11zM659 154l11-11h155l11 11v46l-11 11H670l-11-11z"/>
+</g>
+<g font-family="Georgia,serif" font-weight="bold" font-size="29" text-anchor="middle" fill="#f8e8c6">
+<text x="127" y="161">Same files</text><text x="467" y="76">Service running</text><text x="467" y="186">Service stopped</text>
+<g font-size="25" font-family="Menlo,Consolas,monospace"><text x="748" y="75">$ reload</text><text x="748" y="185">$ reload</text></g>
+<text x="986" y="77" fill="#9cf7c9">OK</text><text x="986" y="187" fill="#ff9c70">FAIL</text>
+</g></svg>
